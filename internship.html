@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Program | Pasiware Technologies Pvt. Ltd.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      letter-spacing: 0;
+    }
+    p,
+    li {
+      line-height: 1.6;
+    }
+    .hero-gradient {
+      background: radial-gradient(circle at 20% 20%, #0d3b4c 0%, #0a192f 55%, #071120 100%);
+    }
+    .footer-gradient {
+      background: linear-gradient(180deg, #091526 0%, #050c17 100%);
+    }
+    html.motion-ready .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+    html.motion-ready .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html.motion-ready .reveal-on-scroll,
+      html.motion-ready .reveal-on-scroll.is-visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+  <a href="#contact"
+     class="fixed left-0 top-1/2 -translate-y-1/2 z-40 bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold tracking-wider py-4 px-2 rounded-r-xl shadow-lg transition-all"
+     style="writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg);">
+    Register Now
+  </a>
+
+  <div class="fixed right-5 bottom-5 z-40 flex flex-col gap-3">
+    <a href="tel:+919648022011" aria-label="Call Pasiware"
+       class="w-12 h-12 rounded-full bg-blue-600 hover:bg-blue-500 text-white flex items-center justify-center shadow-lg transition-transform hover:scale-105">
+      <i class="fa-solid fa-phone text-lg"></i>
+    </a>
+    <a href="https://wa.me/919648022011" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Pasiware"
+       class="w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white flex items-center justify-center shadow-lg transition-transform hover:scale-105">
+      <i class="fa-brands fa-whatsapp text-2xl"></i>
+    </a>
+  </div>
+
+  <header id="top" class="hero-gradient text-white">
+    <!-- Navbar -->
+    <nav class="max-w-6xl mx-auto px-6 sm:px-8 py-5 flex items-center justify-between border-b border-slate-100">
+      <!-- Brand Logo -->
+      <a href="#" class="flex flex-col leading-tight">
+        <span class="text-2xl font-bold tracking-tight flex items-start">
+          Pasiware<sup class="text-xs ml-0.5 font-normal">®</sup>
+        </span>
+        <span class="text-[10px] tracking-[0.22em] text-slate-300 uppercase mt-0.5">
+          Technologies Private Limited
+        </span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
+        <li><a href="#top" class="hover:text-white transition">Home</a></li>
+        <li><a href="#internship" class="hover:text-white transition">Overview</a></li>
+        <li><a href="#courses" class="text-white font-semibold pb-1.5 border-b-2 border-blue-500">Internship</a></li>
+        <li><a href="#curriculum" class="hover:text-white transition">Skills & Tools</a></li>
+        <li><a href="#audience" class="hover:text-white transition">Who can join?</a></li>
+        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+      </ul>
+
+      <a href="#contact"
+         class="inline-flex items-center gap-3 bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md transition">
+        <span>Register now</span>
+        <span class="w-6 h-6 rounded-full bg-blue-700/80 flex items-center justify-center text-xs">
+          <i class="fa-solid fa-arrow-right"></i>
+        </span>
+      </a>
+    </nav>
+
+    <!-- Hero Content -->
+    <div class="max-w-4xl mx-auto px-6 pt-16 pb-28 sm:pt-20 sm:pb-32 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-widest text-slate-200 uppercase mb-6">
+        <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+        <span>Career‑Driven Internship at Pasiware</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-white">
+        Intern. Learn. Grow. Secure your future in software development.
+      </h1>
+      <p class="mt-6 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+        Learn by building real projects, getting practical feedback and working through the tools developers use every day.
+        A clear, hands-on path for students and fresh graduates who are ready to grow their skills.
+      </p>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- SECTION 1: INTERNSHIP OVERVIEW -->
+    <section id="internship" class="max-w-6xl mx-auto px-6 sm:px-8 py-16 sm:py-20">
+      <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <span class="text-xs font-bold tracking-widest uppercase text-blue-600">Internship Overview</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900">Bridging the Gap to a Junior Developer Role</h2>
+          <p class="mt-4 text-slate-600 leading-relaxed">
+            Work on real modules with deadlines, code reviews and professional workflows—so you can start thinking and working like a developer.
+          </p>
+          <ul class="mt-8 space-y-4 text-slate-700">
+            <li class="flex items-start gap-3"><span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs text-blue-600"><i class="fa-solid fa-check"></i></span><span>Create real, working features instead of typical demo assignments.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs text-blue-600"><i class="fa-solid fa-check"></i></span><span>Get mentor feedback to improve your code and development skills.</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs text-blue-600"><i class="fa-solid fa-check"></i></span><span>Follow a clear path from the fundamentals to real-world projects.</span></li>
+          </ul>
+          <div class="mt-8 inline-block rounded-xl border border-slate-200 bg-white px-5 py-3.5 text-sm text-slate-700">
+            <strong class="text-slate-900">Course options:</strong> 6 or 8 months · ~15–20 hours per week · Online + project work
+          </div>
+        </div>
+        <div class="space-y-5">
+          <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+                 alt="Interns collaborating on a project" class="h-64 w-full object-cover" loading="lazy" />
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-slate-900">
+            <p class="mb-3 text-xs font-semibold uppercase tracking-wider text-teal-700">Choose your course duration</p>
+            <div class="grid grid-cols-2 gap-3 text-center text-xs">
+              <div class="rounded-lg border border-blue-100 bg-white p-3"><span class="block font-bold text-blue-600">6 Months</span><span class="mt-1 block text-slate-500">Core skills + project</span></div>
+              <div class="rounded-lg border border-teal-100 bg-white p-3"><span class="block font-bold text-teal-700">8 Months</span><span class="mt-1 block text-slate-500">Advanced practice + projects</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: COURSE COMPARISON -->
+    <section id="courses" class="border-y border-slate-100 bg-slate-50/70 py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8">
+        <div class="text-center">
+          <span class="text-xs font-bold tracking-widest uppercase text-blue-600">
+            Course comparison
+          </span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900">
+            6-Month Course <span class="text-blue-600">vs</span> 8-Month Course
+          </h2>
+          <p class="mt-2 max-w-2xl mx-auto text-sm text-slate-600 leading-relaxed">
+            Compare the topics, hands-on learning and extra benefits included in each course.
+          </p>
+        </div>
+
+        <div class="mt-10 max-w-5xl mx-auto grid gap-8 md:grid-cols-2">
+          <article class="overflow-hidden rounded-xl border border-blue-100 bg-white">
+            <div class="border-b border-blue-100 p-7">
+              <div class="flex items-center justify-between gap-4">
+                <span class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-wider text-blue-600 ring-1 ring-blue-100">
+                  <i class="fa-solid fa-bolt" aria-hidden="true"></i> Core track
+                </span>
+                <span class="text-sm font-semibold text-slate-500">6 months</span>
+              </div>
+              <h3 class="mt-3 text-lg font-bold uppercase tracking-tight text-slate-800">6-Month Course <span class="ml-1 text-blue-600"><i class="fa-solid fa-code" aria-hidden="true"></i></span></h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">Build core software development skills through guided learning and practical project work.</p>
+            </div>
+            <div class="p-7">
+              <p class="text-xs font-bold uppercase tracking-widest text-blue-600">What you will learn</p>
+              <ul class="mt-5 space-y-3 text-sm leading-relaxed text-slate-700">
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-blue-500 bg-white text-[10px] text-blue-600"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Build a strong coding foundation with JavaScript, TypeScript, ES6+, Promises, Async/Await and Git/GitHub, then apply it in mini projects.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-blue-500 bg-white text-[10px] text-blue-600"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Build responsive interfaces with HTML, CSS and Tailwind CSS, then create React apps using components, hooks, routing and state management.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-blue-500 bg-white text-[10px] text-blue-600"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Develop and deploy Node.js/Express REST APIs with MongoDB, Mongoose, JWT authentication and CRUD features.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-blue-500 bg-white text-[10px] text-blue-600"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Build React Native Android apps with Expo, navigation and native features such as camera, GPS and push notifications.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-blue-500 bg-white text-[10px] text-blue-600"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Connect web and mobile apps to backend APIs; practise state management, deployment and Android builds (EAS Build/Gradle).</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-blue-500 bg-white text-[10px] text-blue-600"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Complete a live full-stack capstone project and prepare a portfolio, with DSA basics, mock interviews and resume support.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-xl border border-teal-100 bg-white">
+            <div class="border-b border-teal-100 p-7">
+              <div class="flex items-center justify-between gap-4">
+                <span class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-wider text-teal-700 ring-1 ring-teal-100">
+                  <i class="fa-solid fa-star" aria-hidden="true"></i> Extended track
+                </span>
+                <span class="text-sm font-semibold text-slate-500">8 months</span>
+              </div>
+              <h3 class="mt-3 text-lg font-bold uppercase tracking-tight text-slate-800">8-Month Course <span class="ml-1 text-teal-600"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span></h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">Everything in the core track, plus advanced application development and career preparation.</p>
+            </div>
+            <div class="p-7">
+              <p class="text-xs font-bold uppercase tracking-widest text-teal-700">Everything in 6 months, plus</p>
+              <ul class="mt-5 space-y-3 text-sm leading-relaxed text-slate-700">
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-teal-500 bg-white text-[10px] text-teal-700"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Complete the full 6-month roadmap: JavaScript, TypeScript, Git/GitHub, React, REST APIs, React Native and deployment.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-teal-500 bg-white text-[10px] text-teal-700"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Build an end-to-end application connecting the frontend, backend, APIs and database.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-teal-500 bg-white text-[10px] text-teal-700"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Explore advanced features such as user authentication, form validation and role-based access.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-teal-500 bg-white text-[10px] text-teal-700"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Learn deployment basics and how to prepare a project for hosting.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-teal-500 bg-white text-[10px] text-teal-700"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Practise testing, debugging and improving a larger project with code reviews.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-teal-500 bg-white text-[10px] text-teal-700"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Complete an additional project to showcase a broader range of skills on GitHub.</span></li>
+                <li class="flex items-start gap-3"><span class="mt-1 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-teal-500 bg-white text-[10px] text-teal-700"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span>Get extra portfolio feedback and interview practice based on your projects.</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <p class="mt-7 text-center text-sm text-slate-600">Need help choosing? <a href="#contact" class="font-semibold text-blue-600 underline underline-offset-4 hover:text-blue-700">Contact us</a> to discuss your learning goals.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: TECH STACK -->
+    <section id="curriculum" class="relative overflow-hidden bg-white py-16 sm:py-20">
+      <div class="relative mx-auto max-w-6xl px-5 sm:px-7 lg:px-8">
+        <div class="relative overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/70 p-8 sm:p-9">
+          <div class="relative grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+            <div>
+              <span class="inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-1.5 text-xs font-bold tracking-widest uppercase text-blue-600">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Skills & tools
+              </span>
+              <h2 class="mt-4 text-3xl sm:text-4xl font-bold leading-tight text-slate-900">Learn the tools. Connect the pieces. Build something real.</h2>
+            </div>
+            <p class="max-w-2xl text-slate-600 leading-relaxed lg:justify-self-end">
+              Follow the 6-month path from HTML, CSS, JavaScript, Tailwind CSS and React through backend APIs, Android apps and full-stack deployment.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-12 space-y-12 lg:space-y-14">
+          <div class="grid items-stretch gap-8 md:grid-cols-2">
+            <article class="rounded-2xl border border-slate-100 bg-white p-8 sm:p-9">
+              <div class="flex items-start gap-4">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-xl text-blue-600"><i class="fa-solid fa-display" aria-hidden="true"></i></span>
+                <div><p class="text-xs font-bold uppercase tracking-widest text-blue-600">01 · User interface</p><h3 class="mt-1 text-xl font-bold text-slate-900">Frontend & responsive UI</h3></div>
+              </div>
+              <p class="mt-5 text-base leading-relaxed text-slate-600">Build the parts people see and use, from clean page layouts to interfaces that work smoothly on mobile.</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">HTML</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">CSS</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">JavaScript</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Tailwind CSS</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">React</span>
+              </div>
+              <p class="mt-7 border-t border-slate-100 pt-5 text-base leading-relaxed text-slate-700"><i class="fa-solid fa-wand-magic-sparkles mr-2 text-blue-600" aria-hidden="true"></i><strong>Practice:</strong> responsive pages and reusable interface components.</p>
+            </article>
+            <div class="relative isolate h-72 overflow-hidden rounded-3xl bg-gradient-to-br from-blue-50 to-teal-50 shadow-sm ring-1 ring-slate-200/70 md:h-full md:min-h-[360px]">
+              <svg class="h-full w-full" viewBox="0 0 800 520" role="img" aria-labelledby="frontend-visual-title" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <title id="frontend-visual-title">Responsive website design shown in a browser and mobile preview</title>
+                <defs>
+                  <linearGradient id="frontend-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff6ff"/><stop offset="1" stop-color="#ecfdf5"/></linearGradient>
+                  <linearGradient id="frontend-accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+                  <filter id="frontend-shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#020617" flood-opacity=".35"/></filter>
+                </defs>
+                <rect width="800" height="520" fill="url(#frontend-bg)"/>
+                <circle cx="690" cy="90" r="155" fill="#2563eb" opacity=".08"/>
+                <circle cx="108" cy="450" r="190" fill="#14b8a6" opacity=".08"/>
+                <g filter="url(#frontend-shadow)">
+                  <rect x="76" y="76" width="578" height="354" rx="20" fill="#f8fafc"/>
+                  <path d="M96 76h538a20 20 0 0 1 20 20v38H76V96a20 20 0 0 1 20-20z" fill="#e2e8f0"/>
+                  <circle cx="105" cy="105" r="6" fill="#fb7185"/><circle cx="126" cy="105" r="6" fill="#fbbf24"/><circle cx="147" cy="105" r="6" fill="#34d399"/>
+                  <rect x="180" y="96" width="280" height="18" rx="9" fill="#fff"/>
+                  <rect x="98" y="158" width="102" height="246" rx="10" fill="#eff6ff"/>
+                  <rect x="116" y="178" width="65" height="10" rx="5" fill="#2563eb"/>
+                  <rect x="116" y="205" width="55" height="7" rx="3.5" fill="#bfdbfe"/>
+                  <rect x="116" y="225" width="62" height="7" rx="3.5" fill="#bfdbfe"/>
+                  <rect x="116" y="245" width="48" height="7" rx="3.5" fill="#bfdbfe"/>
+                  <rect x="220" y="162" width="400" height="150" rx="14" fill="#dbeafe"/>
+                  <rect x="246" y="188" width="142" height="11" rx="5.5" fill="#2563eb"/>
+                  <rect x="246" y="212" width="220" height="17" rx="8.5" fill="#1e3a8a"/>
+                  <rect x="246" y="240" width="168" height="9" rx="4.5" fill="#64748b"/>
+                  <rect x="246" y="260" width="121" height="26" rx="8" fill="#2563eb"/>
+                  <rect x="220" y="330" width="122" height="58" rx="10" fill="#fff" stroke="#e2e8f0"/>
+                  <rect x="354" y="330" width="122" height="58" rx="10" fill="#fff" stroke="#e2e8f0"/>
+                  <rect x="488" y="330" width="132" height="58" rx="10" fill="#fff" stroke="#e2e8f0"/>
+                  <rect x="236" y="346" width="57" height="7" rx="3.5" fill="#93c5fd"/><rect x="236" y="362" width="82" height="9" rx="4.5" fill="#cbd5e1"/>
+                  <rect x="370" y="346" width="57" height="7" rx="3.5" fill="#5eead4"/><rect x="370" y="362" width="82" height="9" rx="4.5" fill="#cbd5e1"/>
+                  <rect x="504" y="346" width="57" height="7" rx="3.5" fill="#93c5fd"/><rect x="504" y="362" width="82" height="9" rx="4.5" fill="#cbd5e1"/>
+                </g>
+                <g filter="url(#frontend-shadow)">
+                  <rect x="590" y="226" width="132" height="230" rx="22" fill="#0f172a" stroke="#94a3b8" stroke-width="3"/>
+                  <rect x="600" y="249" width="112" height="181" rx="12" fill="#fff"/>
+                  <rect x="614" y="266" width="58" height="7" rx="3.5" fill="#2563eb"/>
+                  <rect x="614" y="283" width="82" height="54" rx="8" fill="url(#frontend-accent)"/>
+                  <rect x="614" y="349" width="82" height="7" rx="3.5" fill="#cbd5e1"/>
+                  <rect x="614" y="364" width="65" height="7" rx="3.5" fill="#cbd5e1"/>
+                  <rect x="614" y="386" width="52" height="20" rx="6" fill="#2563eb"/>
+                </g>
+                <rect x="76" y="458" width="190" height="34" rx="17" fill="#fff" opacity=".85"/>
+                <circle cx="97" cy="475" r="5" fill="url(#frontend-accent)"/>
+                <text x="111" y="480" fill="#334155" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">RESPONSIVE FRONTEND</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="grid items-stretch gap-8 md:grid-cols-2">
+            <div class="relative isolate order-2 h-72 overflow-hidden rounded-3xl bg-gradient-to-br from-teal-50 to-blue-50 shadow-sm ring-1 ring-slate-200/70 md:order-1 md:h-full md:min-h-[360px]">
+              <svg class="h-full w-full" viewBox="0 0 800 520" role="img" aria-labelledby="backend-visual-title" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <title id="backend-visual-title">Application flow from a web form through Node.js and an API to a server</title>
+                <defs>
+                  <linearGradient id="backend-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ecfdf5"/><stop offset="1" stop-color="#eff6ff"/></linearGradient>
+                  <linearGradient id="backend-accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+                  <filter id="backend-shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#020617" flood-opacity=".34"/></filter>
+                </defs>
+                <rect width="800" height="520" fill="url(#backend-bg)"/>
+                <circle cx="680" cy="70" r="165" fill="#14b8a6" opacity=".08"/><circle cx="100" cy="480" r="180" fill="#2563eb" opacity=".07"/>
+                <text x="62" y="77" fill="#0f766e" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">HOW AN APPLICATION WORKS</text>
+                <g filter="url(#backend-shadow)">
+                  <rect x="54" y="130" width="194" height="244" rx="18" fill="#f8fafc"/>
+                  <path d="M72 130h158a18 18 0 0 1 18 18v28H54v-28a18 18 0 0 1 18-18z" fill="#e2e8f0"/>
+                  <circle cx="77" cy="151" r="5" fill="#fb7185"/><circle cx="94" cy="151" r="5" fill="#fbbf24"/><circle cx="111" cy="151" r="5" fill="#34d399"/>
+                  <rect x="78" y="197" width="142" height="15" rx="7" fill="#1e293b"/>
+                  <rect x="78" y="229" width="142" height="34" rx="8" fill="#fff" stroke="#cbd5e1"/>
+                  <rect x="78" y="277" width="142" height="34" rx="8" fill="#fff" stroke="#cbd5e1"/>
+                  <rect x="78" y="326" width="90" height="25" rx="7" fill="#0f766e"/>
+                  <text x="100" y="343" fill="#fff" font-family="Arial,sans-serif" font-size="11" font-weight="700">SUBMIT</text>
+                </g>
+                <g stroke="url(#backend-accent)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M260 252h58"/><path d="m306 241 12 11-12 11"/>
+                  <path d="M464 252h58"/><path d="m510 241 12 11-12 11"/>
+                </g>
+                <g filter="url(#backend-shadow)">
+                  <rect x="328" y="172" width="132" height="160" rx="20" fill="#f8fafc"/>
+                  <rect x="328" y="172" width="132" height="49" rx="20" fill="#7c3aed"/>
+                  <path d="M328 201h132v20H328z" fill="#7c3aed"/>
+                  <text x="352" y="203" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Node.js</text>
+                  <rect x="350" y="244" width="88" height="9" rx="4.5" fill="#a78bfa"/><rect x="350" y="266" width="70" height="9" rx="4.5" fill="#cbd5e1"/><rect x="350" y="288" width="80" height="9" rx="4.5" fill="#cbd5e1"/>
+                </g>
+                <g filter="url(#backend-shadow)">
+                  <rect x="530" y="172" width="212" height="160" rx="20" fill="#f8fafc"/>
+                  <rect x="530" y="172" width="212" height="49" rx="20" fill="#0f766e"/>
+                  <path d="M530 201h212v20H530z" fill="#0f766e"/>
+                  <text x="558" y="203" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">API  /  SERVER</text>
+                  <rect x="554" y="244" width="164" height="20" rx="7" fill="#ccfbf1"/><circle cx="568" cy="254" r="4" fill="#0f766e"/><rect x="580" y="250" width="80" height="7" rx="3.5" fill="#5eead4"/>
+                  <rect x="554" y="274" width="164" height="20" rx="7" fill="#eff6ff"/><circle cx="568" cy="284" r="4" fill="#2563eb"/><rect x="580" y="280" width="102" height="7" rx="3.5" fill="#93c5fd"/>
+                </g>
+                <rect x="291" y="418" width="218" height="38" rx="19" fill="#fff" opacity=".85"/>
+                <circle cx="315" cy="437" r="6" fill="#2dd4bf"/>
+                <text x="331" y="442" fill="#334155" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">FORM → LOGIC → RESPONSE</text>
+              </svg>
+            </div>
+            <article class="order-1 rounded-2xl border border-slate-100 bg-white p-8 md:order-2 sm:p-9">
+              <div class="flex items-start gap-4">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-100 text-xl text-teal-700"><i class="fa-solid fa-gears" aria-hidden="true"></i></span>
+                <div><p class="text-xs font-bold uppercase tracking-widest text-teal-700">02 · Application logic</p><h3 class="mt-1 text-xl font-bold text-slate-900">Programming & backend</h3></div>
+              </div>
+              <p class="mt-5 text-base leading-relaxed text-slate-600">Build backend services and REST APIs with Node.js and Express, then connect them to web and mobile applications.</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">Node.js</span><span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">Express.js</span><span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">REST APIs</span><span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">JWT</span><span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">Postman</span>
+              </div>
+              <p class="mt-7 border-t border-slate-100 pt-5 text-base leading-relaxed text-slate-700"><i class="fa-solid fa-code-branch mr-2 text-teal-700" aria-hidden="true"></i><strong>Practice:</strong> authenticated CRUD endpoints and frontend-to-backend connections.</p>
+            </article>
+          </div>
+
+          <div class="grid items-stretch gap-8 md:grid-cols-2">
+            <article class="rounded-2xl border border-slate-100 bg-white p-8 sm:p-9">
+              <div class="flex items-start gap-4">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-100 text-xl text-teal-700"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+                <div><p class="text-xs font-bold uppercase tracking-widest text-teal-700">03 · Data storage</p><h3 class="mt-1 text-xl font-bold text-slate-900">Databases & application data</h3></div>
+              </div>
+              <p class="mt-5 text-base leading-relaxed text-slate-600">Learn how to model, store and retrieve application data for full-stack features.</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">MongoDB</span><span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">Mongoose</span><span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">Schemas</span><span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">CRUD</span>
+              </div>
+              <p class="mt-7 border-t border-slate-100 pt-5 text-base leading-relaxed text-slate-700"><i class="fa-solid fa-table-cells mr-2 text-teal-700" aria-hidden="true"></i><strong>Practice:</strong> design MongoDB collections and connect data to API features.</p>
+            </article>
+            <div class="relative isolate h-72 overflow-hidden rounded-3xl bg-gradient-to-br from-teal-50 to-blue-50 shadow-sm ring-1 ring-slate-200/70 md:h-full md:min-h-[360px]">
+              <svg class="h-full w-full" viewBox="0 0 800 520" role="img" aria-labelledby="database-visual-title" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <title id="database-visual-title">Application dashboard with structured database records and a data chart</title>
+                <defs>
+                  <linearGradient id="database-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff6ff"/><stop offset="1" stop-color="#ecfdf5"/></linearGradient>
+                  <linearGradient id="database-accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+                  <filter id="database-shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#020617" flood-opacity=".34"/></filter>
+                </defs>
+                <rect width="800" height="520" fill="url(#database-bg)"/>
+                <circle cx="700" cy="65" r="155" fill="#2dd4bf" opacity=".08"/>
+                <g filter="url(#database-shadow)">
+                  <rect x="80" y="72" width="640" height="376" rx="22" fill="#f8fafc"/>
+                  <path d="M102 72h596a22 22 0 0 1 22 22v47H80V94a22 22 0 0 1 22-22z" fill="#fff"/>
+                  <rect x="108" y="98" width="134" height="12" rx="6" fill="#1e293b"/>
+                  <rect x="608" y="94" width="80" height="22" rx="11" fill="#dbeafe"/>
+                  <rect x="110" y="164" width="210" height="104" rx="14" fill="#eff6ff"/>
+                  <text x="130" y="192" fill="#64748b" font-family="Arial,sans-serif" font-size="12" font-weight="700">TOTAL RECORDS</text>
+                  <text x="130" y="235" fill="#0f172a" font-family="Arial,sans-serif" font-size="30" font-weight="700">12,480</text>
+                  <path d="m264 240 13-15 12 8 18-24" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect x="338" y="164" width="352" height="104" rx="14" fill="#ecfdf5"/>
+                  <text x="358" y="192" fill="#64748b" font-family="Arial,sans-serif" font-size="12" font-weight="700">DATA ACTIVITY</text>
+                  <path d="M358 242c27-7 32-35 56-23s32-22 53-13 30-9 49-18 34 8 48-2 34-7 55-17" fill="none" stroke="url(#database-accent)" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M358 247c27-7 32-35 56-23s32-22 53-13 30-9 49-18 34 8 48-2 34-7 55-17v38H358z" fill="url(#database-accent)" opacity=".12"/>
+                  <rect x="110" y="292" width="580" height="118" rx="12" fill="#fff" stroke="#e2e8f0"/>
+                  <path d="M110 330h580M110 369h580" stroke="#e2e8f0"/>
+                  <path d="M246 292v118M407 292v118M548 292v118" stroke="#e2e8f0"/>
+                  <rect x="128" y="306" width="70" height="8" rx="4" fill="#94a3b8"/>
+                  <rect x="264" y="306" width="93" height="8" rx="4" fill="#94a3b8"/>
+                  <rect x="425" y="306" width="74" height="8" rx="4" fill="#94a3b8"/>
+                  <rect x="567" y="306" width="67" height="8" rx="4" fill="#94a3b8"/>
+                  <circle cx="138" cy="350" r="6" fill="#2563eb"/><rect x="153" y="346" width="65" height="8" rx="4" fill="#cbd5e1"/>
+                  <rect x="264" y="346" width="112" height="8" rx="4" fill="#cbd5e1"/><rect x="425" y="346" width="86" height="8" rx="4" fill="#cbd5e1"/><rect x="567" y="342" width="78" height="16" rx="8" fill="#ccfbf1"/>
+                  <circle cx="138" cy="389" r="6" fill="#14b8a6"/><rect x="153" y="385" width="65" height="8" rx="4" fill="#cbd5e1"/>
+                  <rect x="264" y="385" width="112" height="8" rx="4" fill="#cbd5e1"/><rect x="425" y="385" width="86" height="8" rx="4" fill="#cbd5e1"/><rect x="567" y="381" width="78" height="16" rx="8" fill="#dbeafe"/>
+                </g>
+                <rect x="78" y="465" width="184" height="32" rx="16" fill="#fff" opacity=".85"/>
+                <circle cx="98" cy="481" r="5" fill="#2dd4bf"/>
+                <text x="112" y="486" fill="#334155" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.1">MONGODB · APP DATA</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="grid items-stretch gap-8 md:grid-cols-2">
+            <div class="relative isolate order-2 h-72 overflow-hidden rounded-3xl bg-gradient-to-br from-blue-50 to-teal-50 shadow-sm ring-1 ring-slate-200/70 md:order-1 md:h-full md:min-h-[360px]">
+              <svg class="h-full w-full" viewBox="0 0 800 520" role="img" aria-labelledby="workflow-visual-title" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <title id="workflow-visual-title">Git workflow showing a code review and connected development branches</title>
+                <defs>
+                  <linearGradient id="workflow-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff6ff"/><stop offset="1" stop-color="#ecfdf5"/></linearGradient>
+                  <linearGradient id="workflow-accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+                  <filter id="workflow-shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#020617" flood-opacity=".35"/></filter>
+                </defs>
+                <rect width="800" height="520" fill="url(#workflow-bg)"/>
+                <circle cx="700" cy="75" r="170" fill="#2563eb" opacity=".08"/><circle cx="85" cy="465" r="170" fill="#14b8a6" opacity=".07"/>
+                <g filter="url(#workflow-shadow)">
+                  <rect x="70" y="70" width="660" height="360" rx="20" fill="#f8fafc"/>
+                  <path d="M90 70h620a20 20 0 0 1 20 20v42H70V90a20 20 0 0 1 20-20z" fill="#fff"/>
+                  <circle cx="100" cy="96" r="6" fill="#fb7185"/><circle cx="121" cy="96" r="6" fill="#fbbf24"/><circle cx="142" cy="96" r="6" fill="#34d399"/>
+                  <rect x="177" y="86" width="145" height="19" rx="9.5" fill="#eff6ff"/>
+                  <rect x="100" y="160" width="600" height="52" rx="11" fill="#eff6ff"/>
+                  <circle cx="128" cy="186" r="13" fill="#2563eb"/><path d="m122 186 4 4 8-9" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="153" y="184" fill="#0f172a" font-family="Arial,sans-serif" font-size="14" font-weight="700">Review ready to merge</text>
+                  <text x="153" y="201" fill="#64748b" font-family="Arial,sans-serif" font-size="11">feature/profile-page  ·  3 files changed</text>
+                  <rect x="610" y="176" width="68" height="20" rx="10" fill="#ccfbf1"/><text x="624" y="190" fill="#0f766e" font-family="Arial,sans-serif" font-size="10" font-weight="700">APPROVED</text>
+                  <rect x="100" y="232" width="600" height="158" rx="11" fill="#f1f5f9"/>
+                  <rect x="100" y="232" width="40" height="158" rx="11" fill="#e2e8f0"/>
+                  <text x="115" y="263" fill="#94a3b8" font-family="monospace" font-size="12">1</text><text x="115" y="286" fill="#94a3b8" font-family="monospace" font-size="12">2</text><text x="115" y="309" fill="#94a3b8" font-family="monospace" font-size="12">3</text><text x="115" y="332" fill="#94a3b8" font-family="monospace" font-size="12">4</text><text x="115" y="355" fill="#94a3b8" font-family="monospace" font-size="12">5</text>
+                  <text x="158" y="263" fill="#2563eb" font-family="monospace" font-size="12">function</text><text x="220" y="263" fill="#7c3aed" font-family="monospace" font-size="12">saveProfile</text><text x="292" y="263" fill="#334155" font-family="monospace" font-size="12">(data) {</text>
+                  <rect x="151" y="273" width="466" height="20" rx="4" fill="#dcfce7"/><text x="169" y="287" fill="#15803d" font-family="monospace" font-size="12">+  validateForm(data);</text>
+                  <rect x="151" y="296" width="430" height="20" rx="4" fill="#dcfce7"/><text x="169" y="310" fill="#15803d" font-family="monospace" font-size="12">+  await api.updateUser(data);</text>
+                  <text x="158" y="333" fill="#475569" font-family="monospace" font-size="12">   return response.ok;</text><text x="158" y="356" fill="#334155" font-family="monospace" font-size="12">}</text>
+                  <circle cx="651" cy="341" r="17" fill="#2563eb"/><text x="645" y="346" fill="#fff" font-family="Arial,sans-serif" font-size="11" font-weight="700">JD</text>
+                </g>
+                <rect x="252" y="458" width="296" height="34" rx="17" fill="#fff" opacity=".85"/>
+                <circle cx="276" cy="475" r="5" fill="url(#workflow-accent)"/>
+                <text x="290" y="480" fill="#334155" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.1">GIT BRANCHES · REVIEWS · TEAMWORK</text>
+              </svg>
+            </div>
+            <article class="order-1 rounded-2xl border border-slate-100 bg-white p-7 md:order-2 sm:p-8 lg:p-9">
+              <div class="flex items-start gap-4">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-xl text-blue-600"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                <div><p class="text-xs font-bold uppercase tracking-widest text-blue-600">04 · Integration & delivery</p><h3 class="mt-1 text-xl font-bold text-slate-900">Full-stack builds & collaboration</h3></div>
+              </div>
+              <p class="mt-5 text-base leading-relaxed text-slate-600">Connect web and Android apps to APIs, manage app state, prepare production builds and collaborate using GitHub.</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Axios</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Zustand / Redux</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">EAS Build</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Gradle</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Render / Railway</span><span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Git &amp; GitHub</span>
+              </div>
+              <p class="mt-7 border-t border-slate-100 pt-5 text-base leading-relaxed text-slate-700"><i class="fa-solid fa-users mr-2 text-blue-600" aria-hidden="true"></i><strong>Practice:</strong> ship a connected web and Android project, build an APK and collaborate through code reviews.</p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="audience" class="bg-white py-16 sm:py-20">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-6 sm:px-8 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <span class="text-xs font-bold tracking-widest uppercase text-blue-600">Who is this for?</span>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">For serious learners who want real experience.</h2>
+          <ul class="mt-5 space-y-2.5 text-slate-700">
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check mt-1 text-blue-600"></i><span>Final-year and pre-final-year students preparing for placements.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check mt-1 text-blue-600"></i><span>Freshers who want projects before their first job.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check mt-1 text-blue-600"></i><span>Learners who know the basics and want to deepen their skills through practice.</span></li>
+          </ul>
+          <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h3 class="font-bold text-slate-900">At the end of the internship, you will have:</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-arrow-right mt-1 text-teal-600"></i><span>Projects on GitHub that you can present in interviews.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-arrow-right mt-1 text-teal-600"></i><span>Experience working with deadlines, reviews and team workflows.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-arrow-right mt-1 text-teal-600"></i><span>Confidence explaining your work and technical skills.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 shadow-md">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
+               alt="Interns and mentors discussing their project work" class="h-80 w-full object-cover" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="footer-gradient pt-12 pb-8 text-slate-300">
+    <div class="mx-auto grid max-w-6xl gap-8 border-b border-white/10 px-6 sm:px-8 pb-8 md:grid-cols-2 lg:grid-cols-4">
+      <div class="lg:col-span-2">
+        <h3 class="text-xl font-bold text-white">Pasiware Technologies Pvt. Ltd.</h3>
+        <p class="mt-1 text-xs font-semibold uppercase tracking-wider text-teal-400">Real-World IT Training & Solutions</p>
+        <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-400">
+          Pasiware builds software products and provides practical training and internship programs for students.
+        </p>
+        <div class="mt-5 inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-3.5 py-1.5 text-xs font-medium text-teal-300">
+          <span class="h-2 w-2 animate-pulse rounded-full bg-teal-400"></span>Admissions open for upcoming batches
+        </div>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-white">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#" class="hover:text-white">Home</a></li>
+          <li><a href="#internship" class="hover:text-white">Internship</a></li>
+          <li><a href="#courses" class="hover:text-white">Courses</a></li>
+          <li><a href="#curriculum" class="hover:text-white">Curriculum</a></li>
+          <li><a href="#contact" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-white">Contact</h4>
+        <ul class="space-y-2.5 text-sm text-slate-400">
+          <li><strong class="text-slate-200">Email:</strong> support@pasiware.com</li>
+          <li><strong class="text-slate-200">Phone:</strong> +91 9648022011</li>
+          <li>PV Tower, Bela Road, Paharia, Varanasi, Uttar Pradesh – 221007</li>
+        </ul>
+        <h4 class="mb-3 mt-6 text-sm font-bold uppercase tracking-wider text-white">Follow us</h4>
+        <div class="flex items-center gap-3">
+          <a href="#" aria-label="Facebook" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-blue-600"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+          <a href="#" aria-label="LinkedIn" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-blue-600"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+          <a href="#" aria-label="Instagram" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-pink-600"><i class="fa-brands fa-instagram text-sm"></i></a>
+          <a href="#" aria-label="YouTube" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-red-600"><i class="fa-brands fa-youtube text-sm"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-6 sm:px-8 pt-6 text-xs text-slate-400 sm:flex-row">
+      <p>© Pasiware Technologies Pvt. Ltd. All rights reserved.</p>
+      <p>Made for learners building real project experience.</p>
+    </div>
+  </footer>
+
+  <script>
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealTargets = document.querySelectorAll(
+      'header nav, header .max-w-4xl, main > section > div, main article, main section img, footer > div'
+    );
+
+    if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+      document.documentElement.classList.add('motion-ready');
+
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+
+      revealTargets.forEach((element, index) => {
+        if (element.matches('main article')) {
+          element.style.setProperty('--reveal-delay', `${(index % 2) * 90}ms`);
+        }
+        element.classList.add('reveal-on-scroll');
+        revealObserver.observe(element);
+      });
+    }
+  </script>
+</body>
+</html>

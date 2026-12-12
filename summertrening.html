@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Summer Training Program | Pasiware Technologies Pvt. Ltd.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; line-height: 1.6; letter-spacing: 0; }
+    p, li { line-height: 1.6; }
+    .hero-gradient { background: radial-gradient(circle at 20% 20%, #0d3b4c 0%, #0a192f 55%, #071120 100%); }
+    .footer-gradient { background: linear-gradient(180deg, #091526 0%, #050c17 100%); }
+    html.motion-ready .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+    html.motion-ready .reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+      html.motion-ready .reveal-on-scroll,
+      html.motion-ready .reveal-on-scroll.is-visible { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+  <a href="#contact"
+     class="fixed left-0 top-1/2 z-40 -translate-y-1/2 rounded-r-xl bg-teal-600 px-2 py-4 text-xs font-semibold tracking-wider text-white shadow-lg transition-all hover:bg-teal-500"
+     style="writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg);">
+    Register Now
+  </a>
+
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+    <a href="tel:+919648022011" aria-label="Call Pasiware"
+       class="flex h-12 w-12 items-center justify-center rounded-full bg-blue-600 text-white shadow-lg transition-transform hover:scale-105 hover:bg-blue-500">
+      <i class="fa-solid fa-phone text-lg"></i>
+    </a>
+    <a href="https://wa.me/919648022011" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Pasiware"
+       class="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500 text-white shadow-lg transition-transform hover:scale-105 hover:bg-emerald-400">
+      <i class="fa-brands fa-whatsapp text-2xl"></i>
+    </a>
+  </div>
+
+  <header id="top" class="hero-gradient text-white">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between border-b border-slate-100 px-6 py-5 sm:px-8">
+      <a href="#" class="flex flex-col leading-tight">
+        <span class="flex items-start text-2xl font-bold tracking-tight">
+          Pasiware<sup class="ml-0.5 text-xs font-normal">®</sup>
+        </span>
+        <span class="mt-0.5 text-[10px] uppercase tracking-[0.22em] text-slate-300">
+          Technologies Private Limited
+        </span>
+      </a>
+
+      <ul class="hidden items-center gap-8 text-sm font-medium text-slate-200 md:flex">
+        <li><a href="#top" class="transition hover:text-white">Home</a></li>
+        <li><a href="#overview" class="transition hover:text-white">Overview</a></li>
+        <li><a href="#summer-training" class="transition hover:text-white">Internship</a></li>
+        <li><a href="#program" class="border-b-2 border-blue-500 pb-1.5 font-semibold text-white">Summer Training</a></li>
+        <li><a href="#audience" class="transition hover:text-white">Who can join?</a></li>
+        <li><a href="#contact" class="transition hover:text-white">Contact</a></li>
+      </ul>
+
+      <a href="#contact"
+         class="inline-flex items-center gap-3 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md transition hover:bg-blue-500">
+        <span>Register now</span>
+        <span class="flex h-6 w-6 items-center justify-center rounded-full bg-blue-700/80 text-xs">
+          <i class="fa-solid fa-arrow-right"></i>
+        </span>
+      </a>
+    </nav>
+
+    <div class="mx-auto max-w-4xl px-6 pb-28 pt-16 text-center sm:pb-32 sm:pt-20">
+      <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-slate-200">
+        <span class="h-2 w-2 rounded-full bg-teal-400"></span>
+        <span>Summer Training at Pasiware</span>
+      </div>
+      <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
+        Use your summer break to build real development skills.
+      </h1>
+      <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+        Learn one stack properly, build a guided project and understand how real development happens through focused, hands-on training.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview" class="mx-auto max-w-6xl px-6 py-16 sm:px-8 sm:py-20">
+      <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-blue-600">Summer Training Overview</span>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">
+            A focused 4–6 week program to turn theory into practical skills.
+          </h2>
+          <p class="mt-4 leading-relaxed text-slate-600">
+            Summer training is a project-oriented track where you revise fundamentals, learn practical tools and build a complete working application with mentor support.
+          </p>
+          <ul class="mt-8 space-y-4 text-slate-700">
+            <li class="flex items-start gap-3">
+              <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs text-blue-600"><i class="fa-solid fa-check"></i></span>
+              <span>Learn through practical sessions instead of theory slides.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs text-blue-600"><i class="fa-solid fa-check"></i></span>
+              <span>Get daily practice tasks and direct mentor guidance.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs text-blue-600"><i class="fa-solid fa-check"></i></span>
+              <span>Finish with a complete project for your resume and GitHub.</span>
+            </li>
+          </ul>
+          <div class="mt-8 inline-block rounded-xl border border-slate-200 bg-white px-5 py-3.5 text-sm text-slate-700 shadow-sm">
+            <strong class="text-slate-900">Duration:</strong> 4–6 weeks · 2–3 hours daily · Batch based
+          </div>
+        </div>
+
+        <div class="space-y-5">
+          <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+                 alt="Students learning in a summer training classroom" class="h-64 w-full object-cover" loading="lazy" />
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 text-slate-900">
+            <p class="mb-3 text-xs font-semibold uppercase tracking-wider text-teal-700">Daily schedule</p>
+            <div class="grid grid-cols-2 gap-3 text-center text-xs">
+              <div class="rounded-lg border border-blue-100 bg-white p-3">
+                <span class="block font-bold text-blue-600">2–3 Hours</span>
+                <span class="mt-1 block text-slate-500">Classes + practice</span>
+              </div>
+              <div class="rounded-lg border border-teal-100 bg-white p-3">
+                <span class="block font-bold text-teal-700">Vacation Aligned</span>
+                <span class="mt-1 block text-slate-500">College break schedule</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="program" class="bg-slate-50/70 py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-6 sm:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <span class="text-xs font-bold uppercase tracking-widest text-blue-600">How The Summer Training Runs</span>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">A simple three-phase structure.</h2>
+          <p class="mt-4 leading-relaxed text-slate-600">
+            Move from foundational concepts to a complete project in a clear, guided sequence.
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-8 md:grid-cols-3">
+          <article class="rounded-2xl border border-blue-100 bg-white p-8">
+            <span class="inline-flex rounded-full bg-blue-50 px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-blue-600">Phase 1 · 1–2 weeks</span>
+            <h3 class="mt-5 text-xl font-bold text-slate-900">Foundations</h3>
+            <p class="mt-4 leading-relaxed text-slate-600">
+              Strengthen programming basics and web fundamentals. Set up your editor, Git and project structure.
+            </p>
+          </article>
+
+          <article class="rounded-2xl border border-teal-100 bg-white p-8">
+            <span class="inline-flex rounded-full bg-teal-50 px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-teal-700">Phase 2 · Main weeks</span>
+            <h3 class="mt-5 text-xl font-bold text-slate-900">Building & Practice</h3>
+            <p class="mt-4 leading-relaxed text-slate-600">
+              Implement features step by step, complete assignments and begin your guided mini-project.
+            </p>
+          </article>
+
+          <article class="rounded-2xl border border-indigo-100 bg-white p-8">
+            <span class="inline-flex rounded-full bg-indigo-50 px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-indigo-700">Phase 3 · Final week</span>
+            <h3 class="mt-5 text-xl font-bold text-slate-900">Project & Presentation</h3>
+            <p class="mt-4 leading-relaxed text-slate-600">
+              Finish the project, document it on GitHub and present your work for mentor feedback.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="summer-training" class="relative overflow-hidden bg-white py-16 sm:py-20">
+      <div class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-blue-100/60 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-28 -left-20 h-72 w-72 rounded-full bg-teal-100/50 blur-3xl"></div>
+      <div class="relative mx-auto max-w-6xl px-5 sm:px-7 lg:px-8">
+        <div class="relative overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/70 p-8 sm:p-9">
+          <div class="relative grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+            <div>
+              <span class="inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-blue-600">
+                <i class="fa-solid fa-sun"></i> What you will learn
+              </span>
+              <h2 class="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
+                Learn the tools. Build the project. Make your summer count.
+              </h2>
+            </div>
+            <p class="max-w-2xl leading-relaxed text-slate-600 lg:justify-self-end">
+              Follow a structured syllabus, work with a mentor and build a project that shows how frontend, backend and database connect.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-12 space-y-12 lg:space-y-14">
+          <div class="grid items-stretch gap-8 md:grid-cols-2">
+            <article class="rounded-2xl border border-slate-100 bg-white p-8 sm:p-9">
+              <div class="flex items-start gap-4">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-xl text-blue-600"><i class="fa-solid fa-display"></i></span>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-widest text-blue-600">01 · Fundamentals</p>
+                  <h3 class="mt-1 text-xl font-bold text-slate-900">Programming & Web Basics</h3>
+                </div>
+              </div>
+              <p class="mt-5 leading-relaxed text-slate-600">
+                Strengthen syntax, logic and problem-solving before applying your skills in a real interface.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">JavaScript</span>
+                <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Python</span>
+                <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">HTML5</span>
+                <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">Modern CSS</span>
+              </div>
+              <p class="mt-7 border-t border-slate-100 pt-5 leading-relaxed text-slate-700"><i class="fa-solid fa-wand-magic-sparkles mr-2 text-blue-600"></i><strong>Practice:</strong> responsive layouts and programming exercises.</p>
+            </article>
+
+            <div class="relative isolate h-72 overflow-hidden rounded-3xl bg-gradient-to-br from-blue-50 to-teal-50 ring-1 ring-slate-200/70 md:h-full md:min-h-[360px]">
+              <div class="absolute inset-0 flex items-center justify-center p-8">
+                <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-5 shadow-xl">
+                  <div class="mb-5 flex items-center gap-2 border-b border-slate-100 pb-3">
+                    <span class="h-3 w-3 rounded-full bg-rose-400"></span><span class="h-3 w-3 rounded-full bg-amber-400"></span><span class="h-3 w-3 rounded-full bg-emerald-400"></span>
+                  </div>
+                  <div class="grid grid-cols-[70px_1fr] gap-4">
+                    <div class="space-y-3 rounded-lg bg-blue-50 p-3"><div class="h-2 rounded bg-blue-500"></div><div class="h-2 rounded bg-blue-200"></div><div class="h-2 rounded bg-blue-200"></div></div>
+                    <div>
+                      <div class="h-24 rounded-lg bg-gradient-to-br from-blue-500 to-teal-400"></div>
+                      <div class="mt-3 grid grid-cols-3 gap-2"><div class="h-10 rounded bg-slate-100"></div><div class="h-10 rounded bg-slate-100"></div><div class="h-10 rounded bg-slate-100"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid items-stretch gap-8 md:grid-cols-2">
+            <div class="relative isolate h-72 overflow-hidden rounded-3xl bg-gradient-to-br from-teal-50 to-blue-50 ring-1 ring-slate-200/70 md:h-full md:min-h-[360px]">
+              <div class="absolute inset-0 flex items-center justify-center p-8">
+                <div class="flex w-full max-w-md items-center justify-between">
+                  <div class="h-36 w-28 rounded-2xl border border-slate-200 bg-white p-4 shadow-lg">
+                    <div class="h-3 w-16 rounded bg-slate-800"></div><div class="mt-5 h-8 rounded border border-slate-200"></div><div class="mt-3 h-8 rounded border border-slate-200"></div><div class="mt-4 h-7 w-16 rounded bg-teal-600"></div>
+                  </div>
+                  <i class="fa-solid fa-arrow-right text-2xl text-teal-500"></i>
+                  <div class="h-36 w-36 rounded-2xl border border-slate-200 bg-white p-4 shadow-lg">
+                    <div class="h-5 w-20 rounded bg-teal-600"></div><div class="mt-5 space-y-2"><div class="h-3 rounded bg-teal-100"></div><div class="h-3 rounded bg-blue-100"></div><div class="h-3 rounded bg-slate-100"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <article class="rounded-2xl border border-slate-100 bg-white p-8 sm:p-9">
+              <div class="flex items-start gap-4">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-100 text-xl text-teal-700"><i class="fa-solid fa-gears"></i></span>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-widest text-teal-700">02 · Main Stack</p>
+                  <h3 class="mt-1 text-xl font-bold text-slate-900">Framework & Application Building</h3>
+                </div>
+              </div>
+              <p class="mt-5 leading-relaxed text-slate-600">
+                Choose a guided technology path and use frameworks to turn concepts into working features.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">Core Java</span>
+                <span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">Django</span>
+                <span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">PHP</span>
+                <span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">Bootstrap</span>
+              </div>
+              <p class="mt-7 border-t border-slate-100 pt-5 leading-relaxed text-slate-700"><i class="fa-solid fa-code-branch mr-2 text-teal-700"></i><strong>Practice:</strong> complete application features and one guided project.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-slate-200 bg-slate-50/70 py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-6 sm:px-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-blue-600">Summer Training Tech Stacks</span>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">Choose a technology path that fits your goals.</h2>
+          <p class="mt-3 leading-relaxed text-slate-600">Learn the stack with guided projects, practical exercises and mentor support.</p>
+        </div>
+        <div class="mt-10 grid gap-8 md:grid-cols-3">
+          <article class="rounded-xl border border-slate-200 bg-white p-7">
+            <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-blue-50 text-lg text-blue-600"><i class="fa-solid fa-display"></i></span>
+            <h3 class="mt-4 text-lg font-bold text-slate-900">Web UI & Design</h3>
+            <p class="mt-1.5 text-sm text-slate-500">Perfect for starting with web development.</p>
+            <ul class="mt-4 grid grid-cols-2 gap-x-3 gap-y-2 text-sm text-slate-700">
+              <li><i class="fa-solid fa-check mr-1.5 text-blue-500"></i>HTML</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-blue-500"></i>CSS</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-blue-500"></i>Bootstrap</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-blue-500"></i>Responsive UI</li>
+            </ul>
+          </article>
+          <article class="rounded-xl border border-slate-200 bg-white p-7">
+            <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-teal-50 text-lg text-teal-700"><i class="fa-solid fa-code"></i></span>
+            <h3 class="mt-4 text-lg font-bold text-slate-900">Programming & Backend</h3>
+            <p class="mt-1.5 text-sm text-slate-500">Go deeper into logic and server-side development.</p>
+            <ul class="mt-4 grid grid-cols-2 gap-x-3 gap-y-2 text-sm text-slate-700">
+              <li><i class="fa-solid fa-check mr-1.5 text-teal-600"></i>Core Java</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-teal-600"></i>Python</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-teal-600"></i>Django</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-teal-600"></i>PHP</li>
+            </ul>
+          </article>
+          <article class="rounded-xl border border-slate-200 bg-white p-7">
+            <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-indigo-50 text-lg text-indigo-600"><i class="fa-solid fa-database"></i></span>
+            <h3 class="mt-4 text-lg font-bold text-slate-900">Database & Tools</h3>
+            <p class="mt-1.5 text-sm text-slate-500">Complete your understanding of full-stack apps.</p>
+            <ul class="mt-4 grid grid-cols-2 gap-x-3 gap-y-2 text-sm text-slate-700">
+              <li><i class="fa-solid fa-check mr-1.5 text-indigo-600"></i>SQL / MySQL</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-indigo-600"></i>Database</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-indigo-600"></i>Git & GitHub</li>
+              <li><i class="fa-solid fa-check mr-1.5 text-indigo-600"></i>Deployment</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="audience" class="bg-white py-16 sm:py-20">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-6 sm:px-8 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-blue-600">Who is this for?</span>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">Make your summer genuinely useful.</h2>
+          <ul class="mt-6 space-y-3 text-slate-700">
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check mt-1 text-blue-600"></i><span>1st to 3rd year students who want stronger foundations.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check mt-1 text-blue-600"></i><span>Learners who know theory but have not built a complete app.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check mt-1 text-blue-600"></i><span>Students who want at least one project before applying for internships.</span></li>
+          </ul>
+          <div class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-6">
+            <h3 class="font-bold text-slate-900">What will you walk away with?</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-arrow-right mt-1 text-teal-600"></i><span>One guided project you can present on GitHub.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-arrow-right mt-1 text-teal-600"></i><span>Stronger fundamentals and comfort with Git and frameworks.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-arrow-right mt-1 text-teal-600"></i><span>A better starting point for future internships and programs.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 shadow-md">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
+               alt="Students and mentors discussing project work" class="h-96 w-full object-cover" loading="lazy" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer-gradient pb-8 pt-16 text-slate-300">
+    <div class="mx-auto grid max-w-6xl gap-10 border-b border-white/10 px-6 pb-12 sm:px-8 md:grid-cols-2 lg:grid-cols-4">
+      <div class="lg:col-span-2">
+        <h3 class="text-xl font-bold text-white">Pasiware Technologies Pvt. Ltd.</h3>
+        <p class="mt-1 text-xs font-semibold uppercase tracking-wider text-teal-400">Real-World IT Training & Solutions</p>
+        <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-400">
+          Pasiware builds software products and provides practical training and summer programs for students.
+        </p>
+        <div class="mt-5 inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-3.5 py-1.5 text-xs font-medium text-teal-300">
+          <span class="h-2 w-2 animate-pulse rounded-full bg-teal-400"></span>Admissions open for upcoming batches
+        </div>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-white">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#top" class="hover:text-white">Home</a></li>
+          <li><a href="#overview" class="hover:text-white">Overview</a></li>
+          <li><a href="#program" class="hover:text-white">Program</a></li>
+          <li><a href="#summer-training" class="hover:text-white">Curriculum</a></li>
+          <li><a href="#contact" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-white">Contact</h4>
+        <ul class="space-y-2.5 text-sm text-slate-400">
+          <li><strong class="text-slate-200">Email:</strong> support@pasiware.com</li>
+          <li><strong class="text-slate-200">Phone:</strong> +91 9648022011</li>
+          <li>PV Tower, Bela Road, Paharia, Varanasi, Uttar Pradesh – 221007</li>
+        </ul>
+        <h4 class="mb-3 mt-6 text-sm font-bold uppercase tracking-wider text-white">Follow us</h4>
+        <div class="flex items-center gap-3">
+          <a href="#" aria-label="Facebook" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-blue-600"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+          <a href="#" aria-label="LinkedIn" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-blue-600"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+          <a href="#" aria-label="Instagram" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-pink-600"><i class="fa-brands fa-instagram text-sm"></i></a>
+          <a href="#" aria-label="YouTube" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-red-600"><i class="fa-brands fa-youtube text-sm"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-6 pt-6 text-xs text-slate-400 sm:flex-row sm:px-8">
+      <p>© Pasiware Technologies Pvt. Ltd. All rights reserved.</p>
+      <p>Made for learners building real project experience.</p>
+    </div>
+  </footer>
+
+  <script>
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealTargets = document.querySelectorAll(
+      'header nav, header .max-w-4xl, main > section > div, main article, main section img, footer > div'
+    );
+
+    if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+      document.documentElement.classList.add('motion-ready');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+
+      revealTargets.forEach((element, index) => {
+        if (element.matches('main article')) {
+          element.style.setProperty('--reveal-delay', `${(index % 2) * 90}ms`);
+        }
+        element.classList.add('reveal-on-scroll');
+        revealObserver.observe(element);
+      });
+    }
+  </script>
+</body>
+</html>
